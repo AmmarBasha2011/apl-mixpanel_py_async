@@ -1,20 +1,20 @@
 {
-  "name": "mixpanel_py_async",
-  "package": "mixpanel-py-async",
-  "version": "1.0.0",
-  "title": "مكتبة mixpanel_py_async — مكتبة mixpanel_async للغة APL للغة APL",
-  "description": "مكتبة mixpanel_async للغة APL. كلمات عربية للغة APL تلف حزمة mixpanel_async.",
-  "entry": "mixpanel_py_async_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mixpanel-py-async"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mixpanel_py_async"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mixpanel_py_async"
+ "name": "mixpanel_py_async",
+ "package": "mixpanel-py-async",
+ "version": "1.0.0",
+ "title": "مكتبة mixpanel_py_async للغة APL",
+ "description": "مكتبة mixpanel_async للغة APL. كلمات عربية للغة APL تلف حزمة mixpanel_async.",
+ "entry": "mixpanel_py_async_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mixpanel-py-async"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mixpanel_py_async"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mixpanel_py_async"
 }
